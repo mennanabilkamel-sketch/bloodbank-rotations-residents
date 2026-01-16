@@ -1,0 +1,5 @@
+{
+  "name": "BloodBank Rotations",
+  "description": "An automated rotation manager for blood bank donation campaigns. Features strict-order resident assignment, campaign tracking, and AI-powered scheduling assistance.",
+  "requestFramePermissions": []
+}
